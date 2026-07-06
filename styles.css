@@ -245,6 +245,8 @@ html {
   background: #ffffff;
   border-radius: 2px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 600px;
 }
 
 .contact-form h3 {
@@ -373,13 +375,7 @@ html {
 }
 
 #contact-grid {
-  grid-template-columns: repeat(2, 1fr);
-}
-
-/* Media query for tablet and mobile view of contact section */
-@media (max-width: 768px) {
-  #contact-grid {
-    grid-template-columns: 1fr;
-  }
+  display: flex;
+  justify-content: center;
 }
 
