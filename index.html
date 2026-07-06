@@ -43,6 +43,61 @@
           </div>
         </article>
       </section>
+
+      <header class="section-header" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+      </header>
+
+      <section class="grid" id="contact-grid">
+        <!-- Tile 1: Contact Form -->
+        <article class="tile tile--form">
+          <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="Your Email" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Send Message</button>
+          </form>
+        </article>
+
+
+        <!-- Tile 3: Contact Details -->
+        <article class="tile tile--details">
+          <div class="details-card">
+            <h3>Get In Touch</h3>
+            <div class="details-item">
+              <span class="details-icon">📍</span>
+              <div class="details-text">
+                <h4>Address</h4>
+                <p>123 Grand Luxury Boulevard, Suite 500, Paradise Valley, CA 90210</p>
+              </div>
+            </div>
+            <div class="details-item">
+              <span class="details-icon">📞</span>
+              <div class="details-text">
+                <h4>Phone</h4>
+                <p><a href="tel:+18005550199">+1 (800) 555-0199</a></p>
+              </div>
+            </div>
+            <div class="details-item">
+              <span class="details-icon">✉️</span>
+              <div class="details-text">
+                <h4>Email</h4>
+                <p><a href="mailto:concierge@grandluxuryhotel.com">concierge@grandluxuryhotel.com</a></p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
     </main>
   </body>
 </html>
